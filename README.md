@@ -1,6 +1,7 @@
 # project-seg
 
-Istg this repo will only be used for peaceful purposes 🐧🐧🐧
+We are two commits away from a major breakthrough to be used for peaceful purposes 🐧 
+Istg it will only be used for research, and will certainly never be used for attacking H... oh boy 🐧🐧🐧
 
 ## Project Structure
 
