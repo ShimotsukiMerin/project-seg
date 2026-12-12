@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.cache/
+.zig-cache/
+.venv-build/
+*.build/
+*.dist/
+*.onefile-build/
+nuitka-crash-report.xml
+scripts/hu57
+scripts/hu57.exe
+.env
+.env.*
+!.env.example
